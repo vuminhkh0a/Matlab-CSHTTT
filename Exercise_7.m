@@ -55,10 +55,6 @@ xlabel('SNR in dB'); ylabel('P_b');
 legend('P_b with coder (Custom Viterbi)', 'P_b without coder');
 grid on; hold off;
 
-% =========================================================================
-% LOCAL FUNCTIONS (No Toolboxes Required)
-% =========================================================================
-
 function coded_bits = conv_encode(meg)
     % Custom convolutional encoder (Rate 1/2, K=3, polynomials 7 and 5)
     N = length(meg);
