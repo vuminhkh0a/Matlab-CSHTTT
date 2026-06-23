@@ -183,7 +183,7 @@ function sym_out = custom_16qam_demod(rx_in)
     sym_out = I_est + 4 * Q_est;
 end
 
-% Custom AWGN Adder
+% AWGN
 function rs_noisy = custom_awgn(rs, snr_dB)
     sig_power = mean(abs(rs).^2);
     noise_power = sig_power / (10^(snr_dB / 10));
